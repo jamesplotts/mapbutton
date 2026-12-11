@@ -1,5 +1,7 @@
 # Map Button
 
+**Download:** [railroadermods.com/mod/mapbutton](https://railroadermods.com/mod/mapbutton) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/mapbutton
 Download: https://github.com/jamesplotts/mapbutton/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=mapbutton
