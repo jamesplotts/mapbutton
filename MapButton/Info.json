@@ -3,6 +3,7 @@
   "version": "__VERSION__",
   "name": "Map Button",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/mapbutton",
   "description": "A small see-through map symbol in the upper-left corner of the screen. Click it to open the map window. It's hidden while the map is open.",
   "assemblies": ["MapButton.dll"],
   "dependencies": {
