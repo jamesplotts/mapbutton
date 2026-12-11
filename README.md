@@ -4,8 +4,6 @@
 
 Source: https://github.com/jamesplotts/mapbutton
 Download: https://github.com/jamesplotts/mapbutton/releases
-Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=mapbutton
-
 A Railroader 0.6 mod. It puts a small, see-through map symbol in the upper-left corner of the screen. Click it and the map window opens. The symbol is hidden while the map is open, and it brightens when the mouse is over it.
 
 ## Install
